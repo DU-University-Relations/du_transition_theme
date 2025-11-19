@@ -1,10 +1,10 @@
 {
-  "name": "university-of-denver/du_bootstrap",
+  "name": "university-of-denver/du_transition_theme",
   "description": "Bootstrap 5 base theme.",
   "type": "drupal-theme",
   "version": "2.0.1",
   "license": "GPL-2.0-or-later",
-  "homepage": "https://github.com/University-of-Denver/du_bootstrap",
+  "homepage": "https://github.com/University-of-Denver/du_transition_theme",
   "require": {
     "twbs/bootstrap": "^5.0.0",
     "drupal/bootstrap":">=3.32 || ^5.0",
