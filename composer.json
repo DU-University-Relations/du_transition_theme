@@ -1,6 +1,6 @@
 {
-  "name": "du-university-relations/du_transition_theme",
-  "description": "Bootstrap 5 base theme.",
+  "name": "university-of-denver/du_transition_theme",
+  "description": "Theme with support in D9, D10, and D11 for University of Denver",
   "type": "drupal-theme",
   "version": "2.0.1",
   "license": "GPL-2.0-or-later",
