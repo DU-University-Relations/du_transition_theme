@@ -23,7 +23,7 @@
     "isotope-layout": "^3.0.6"
   },
   "devDependencies": {
-    "browser-sync": "^2.24.7",
+    "browser-sync": "^3.0.4",
     "del": "^3.0.0",
     "gulp": "^4.0.0",
     "gulp-autoprefixer": "^4.1.0",
